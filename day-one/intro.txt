@@ -1,0 +1,44 @@
+DAY ONE • Edición 06
+Tema instrumental nuevo creado con Sound y mezclado para esta escena.
+Efectos de sonido con designación CC0 en las páginas consultadas. Extractos recortados y mezclados con cambios de nivel, panorama, ecualización, velocidad y reverberación. Esta indicación de CC0 corresponde a los efectos fuente.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Freesound
+Freesound - Baby Chicks Chirping, Rustling, and Pecking by YostPeter
+https://freesound.org/people/YostPeter/sounds/468451/
+Freesound - Conveyor belt by TiesWijnen
+https://freesound.org/people/TiesWijnen/sounds/478247/
+Freesound - Industrial Conveyor Belt by Kinoton
+https://freesound.org/people/Kinoton/sounds/519027/
+Freesound - belt drive motor machine industrial wobble.flac by kyles
+https://freesound.org/people/kyles/sounds/455666/
+Freesound - Grunting effort pushing something.wav by DeqstersLab
+https://freesound.org/people/DeqstersLab/sounds/680135/
+Freesound - GruntM.ogg by egomassive
+https://freesound.org/people/egomassive/sounds/536751/
+Freesound - Male grunt.MP3 by SoundsForHim
+https://freesound.org/people/SoundsForHim/sounds/399626/
+Freesound - 18 Cardboard Box Unfolding Flaps.mp3 by Coral_Island_Studios
+https://freesound.org/people/Coral_Island_Studios/sounds/459443/
+Freesound - open-cardboard-box-compartment.wav by newagesoup
+https://freesound.org/people/newagesoup/sounds/364740/
+
+Kenney • Impact Sounds
+https://kenney.nl/assets/impact-sounds
+https://cc0-sounds.exi.software/collection/kenney_impactsounds/
+footstep_carpet_000.ogg
+footstep_concrete_000.ogg
+footstep_concrete_001.ogg
+footstep_concrete_002.ogg
+footstep_wood_000.ogg
+impactGeneric_light_000.ogg
+impactMetal_heavy_000.ogg
+impactMetal_light_001.ogg
+impactMetal_medium_000.ogg
+impactPlank_medium_000.ogg
+impactPunch_medium_000.ogg
+impactSoft_heavy_000.ogg
+impactSoft_medium_001.ogg
+impactTin_medium_000.ogg
+impactWood_light_001.ogg
+impactWood_light_002.ogg

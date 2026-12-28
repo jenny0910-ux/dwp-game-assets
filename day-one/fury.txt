@@ -1,0 +1,9 @@
+Efectos sintetizados y mezcla original para DAY ONE. Extractos de efectos CC0 del proyecto anterior, con edición de velocidad, tono, filtros y volumen.
+YostPeter • Baby Chicks Chirping, Rustling, and Pecking
+https://freesound.org/people/YostPeter/sounds/468451/
+DeqstersLab • Grunting effort pushing something.wav
+https://freesound.org/people/DeqstersLab/sounds/680135/
+Kenney • Impact Sounds
+https://kenney.nl/assets/impact-sounds
+https://creativecommons.org/publicdomain/zero/1.0/
+Rótulos en Helvetiker Bold. Ver licencia de tipografía incluida. Visor con Three.js.
