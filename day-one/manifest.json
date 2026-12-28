@@ -1,0 +1,209 @@
+{
+  "version": "4.4",
+  "files": {
+    "Day-One-Menu.mp3": {
+      "bytes": 1728740,
+      "sha256": "83f85967a11608ceaf5c16103f4670ac0a4268faf926d1f7ddb636be1c4ddeaf"
+    },
+    "Day-One-RT07.mp4": {
+      "bytes": 13426087,
+      "sha256": "2d640f17f085bf5caedc09a3939916f1c059b7b38e83a3ffb8203661ab675256"
+    },
+    "chick07.glb": {
+      "bytes": 272972,
+      "sha256": "c3b49581014c25ddbd69e4fca7a59593a6c95617f9b3a9fb4d20d08be69fe4fe"
+    },
+    "credits/audio.txt": {
+      "bytes": 891,
+      "sha256": "63961429f3efdc2f3832becdab70ae08eb0a8a248f6e985696daf1a44c199b07"
+    },
+    "credits/font.txt": {
+      "bytes": 2006,
+      "sha256": "35e8279356d7890871c4fce804d157e3f21456a7311ef2caab5cb4705c71b6bd"
+    },
+    "credits/fury.txt": {
+      "bytes": 577,
+      "sha256": "17129262c56a6c065282f4e0a16bb21d37b64a763cd321a153e905a2b49698bc"
+    },
+    "credits/intro.txt": {
+      "bytes": 1933,
+      "sha256": "a4e94de6a9a252baf7dac86b430dfbb7b19a4e5a47c5b973eccff941467bc0c3"
+    },
+    "credits/last-shift.txt": {
+      "bytes": 83,
+      "sha256": "cef5f4b942a298eb627dee76b4ec8edae2993115d517cc5948f204a9050f843d"
+    },
+    "credits/react-dom.txt": {
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    "credits/react.txt": {
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    "credits/scheduler.txt": {
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    "credits/tailwindcss.txt": {
+      "bytes": 1071,
+      "sha256": "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985"
+    },
+    "credits/three.txt": {
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    "day-one.css": {
+      "bytes": 55271,
+      "sha256": "7f909afcdbef6002cc90c17383b5d36b16a364cf1c704ff765cc0fd376245dbb"
+    },
+    "day-one.js": {
+      "bytes": 1080766,
+      "sha256": "98a58ae4dea97c269cd5ba46b3ba234cfc5b43ed122b8d57fa9baaf48deda476"
+    },
+    "escape07.glb": {
+      "bytes": 142488,
+      "sha256": "de97be8805affd69be33dba4409638a2a8d3ade68aeb32c327d3d0c5a41aedfe"
+    },
+    "factory07.glb": {
+      "bytes": 10277596,
+      "sha256": "ac0296bb3bf642f32ee4d77649c3ead42763a208bff9fe2750aab0c45f992f5b"
+    },
+    "flock.wav": {
+      "bytes": 172844,
+      "sha256": "8c8a1a33cbf99d8026ad7e7b7187c713298bd99fe17c862341218687acfc104d"
+    },
+    "forest-shadow.mp3": {
+      "bytes": 4051283,
+      "sha256": "e6c4a11e0146688b4913feb56ce0ea90c01a3e817860758d5a781b62f0f99322"
+    },
+    "fury-v2.glb": {
+      "bytes": 2491928,
+      "sha256": "1707561da540c0e323f5c81d09744b8ee257cf8db0169ef9ac752138f4d08cdf"
+    },
+    "fury.wav": {
+      "bytes": 864044,
+      "sha256": "8da3a44c3228595c7bd02897761a983f22c22a0e421ff3378e0c298b472315c6"
+    },
+    "hero07.glb": {
+      "bytes": 320364,
+      "sha256": "0c7b71cc68b9f7b332f610f319633639b8f8873af9283910c24409e378c5d15f"
+    },
+    "how-to-play.png": {
+      "bytes": 24086,
+      "sha256": "8f4cca1437855f1533a7280e496f85731b842d763d07cc1142ec58248e4a3458"
+    },
+    "index.html": {
+      "bytes": 474,
+      "sha256": "db6c2fb9fe959f01fbe736b910e720db85ff53cf897f350a67e5b9964eea9cf9"
+    },
+    "last-shift.wav": {
+      "bytes": 1920044,
+      "sha256": "787180ed945df7d06da74c70fe01892fcca1321cf4b6bb8419e81e0ab1118563"
+    },
+    "menu-horizontal.png": {
+      "bytes": 1745047,
+      "sha256": "5b49c47951b001a26d83ea27fdb6f7e3ee831fe49cb8b73861b2182f1330b0d2"
+    },
+    "menu-vertical.png": {
+      "bytes": 1828570,
+      "sha256": "fb91fb228fef875c6811c86e3e42bbb47e27b950efe0004772f47b42d2ce9ff1"
+    },
+    "play.png": {
+      "bytes": 17711,
+      "sha256": "f6483f1191c2f80edc6adf5b4ff936ca935d3e20c43da090f637abcc26640a6b"
+    },
+    "skip-intro.png": {
+      "bytes": 26880,
+      "sha256": "09ed1f356a6d3364d42fef1df90eb4873ab0c38ba145a36019615fa5347449ab"
+    },
+    "timeout-closed.mp4": {
+      "bytes": 10401827,
+      "sha256": "53d58add50bb5e0b5a2b80978b6cddf1fbe673ff6c3c954312e696350a9f885d"
+    },
+    "timeout-open.mp4": {
+      "bytes": 9103975,
+      "sha256": "c5a39a349e725b70885b06063c95bb6d78d6d9e9f48ec8d1b4dff8d6bb22e1b7"
+    },
+    "tutorial.mp4": {
+      "bytes": 4750441,
+      "sha256": "079e3585a851ff7480a8fc6db26720d10a65914f6e6e0f9e0a5c2c9e180ed112"
+    },
+    "ui/ajustes.png": {
+      "bytes": 27438,
+      "sha256": "67da517659a2efb31175c3515711c990555b1a71c8808607d682770c0876eb37"
+    },
+    "ui/ayuda.png": {
+      "bytes": 35675,
+      "sha256": "c26e6e52e95ca4af5ea9463d1a88b2fae1d7df8ec761698adb5c99b674320219"
+    },
+    "ui/camera.png": {
+      "bytes": 19235,
+      "sha256": "4c8c683d27cff5211f9e08560bd703fcac148b0a8c4f54c0b5acf0bbdfc80719"
+    },
+    "ui/chirp.png": {
+      "bytes": 21231,
+      "sha256": "0ebd52bb8e82a5667d7232f87b5187540886ef86b1ef1f466df6ac655ef4b1fe"
+    },
+    "ui/follow.png": {
+      "bytes": 17478,
+      "sha256": "16a6658538be2f97c02510a6e5da1c13bf9dd1e07976b14e1baeec97f5f8b331"
+    },
+    "ui/fury.png": {
+      "bytes": 16669,
+      "sha256": "2a63b7f1c51a7dbfb8fcb44628d912b6b959fc7bc3446e76657e645ea42547f0"
+    },
+    "ui/game-over.png": {
+      "bytes": 204857,
+      "sha256": "7a358e560c71a667d04da1f31e90004d8fb1b0847225d0dd891f63c731298abe"
+    },
+    "ui/interact.png": {
+      "bytes": 19489,
+      "sha256": "ebe5268c10cd7639bf3e36ce65f4c15c558e2266b41764d2ab794637de5064b1"
+    },
+    "ui/jugar.png": {
+      "bytes": 24384,
+      "sha256": "4cea1046d42fdc670c142d90bd5a8a9e94c2b234f97312e106b455c67b649d37"
+    },
+    "ui/jump.png": {
+      "bytes": 15569,
+      "sha256": "a48166562d90035835bda9b1c9656a9ebfddd305ee83c849ccca1254d8ec7a24"
+    },
+    "ui/mute.png": {
+      "bytes": 17917,
+      "sha256": "09a9b3aa42ad38aa4aa7b786b3ab7a6f0c3cbb096bcb6bdd29fa6addee61f986"
+    },
+    "ui/pause.png": {
+      "bytes": 17135,
+      "sha256": "b6c6057fcfdd44c8104c0aa55bfea2c18314d379c1bcb615fe0d18ff61b3454c"
+    },
+    "ui/safe.png": {
+      "bytes": 18272,
+      "sha256": "151f7f229acd9a964561dda66f8d937d6c363c5f0eb0fbd501066451ec5e77a4"
+    },
+    "ui/saltar.png": {
+      "bytes": 25708,
+      "sha256": "f0bb14cb0a1eb2a86c32a149e10d06d4ed7a877bf211d7a1af4fd0fc96025769"
+    },
+    "ui/settings.png": {
+      "bytes": 28752,
+      "sha256": "56e8d1c2efb16b22b8a58be3b7fcaef4601c55760ef3478e7286aa5be9160a22"
+    },
+    "ui/sound.png": {
+      "bytes": 19772,
+      "sha256": "9e2c187c9b0b62cc80372c7310ba0b9b2c7de1d652e587d5e8c7ca111a3d2031"
+    },
+    "ui/stick.png": {
+      "bytes": 13585,
+      "sha256": "22173b79bfd0217247b771f4798d782682353143b6ad1f75fdb02cdf6b2e47bc"
+    },
+    "ui/thumb.png": {
+      "bytes": 13983,
+      "sha256": "0fcbedeaa43929973e6fad12b47c3e4cb874307cbeedb5db787b0feb39cef562"
+    },
+    "worker08.glb": {
+      "bytes": 628360,
+      "sha256": "db86d3e9dd8652fb798ae3f940a40f9bd100aaba929db822816e5f67b555e1f6"
+    }
+  }
+}
